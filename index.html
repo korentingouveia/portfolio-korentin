@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio de Korentin Gouveia — conseiller clientèle." />
+    <title>Korentin Gouveia — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <button class="brand" data-tab="accueil" aria-label="Accueil">K<span>G</span><i></i></button>
+      <nav class="tabs" role="tablist" aria-label="Navigation du portfolio">
+        <button role="tab" aria-selected="true" aria-controls="accueil" id="tab-accueil" data-tab="accueil">Accueil</button>
+        <button role="tab" aria-selected="false" aria-controls="parcours" id="tab-parcours" data-tab="parcours">Parcours</button>
+        <button role="tab" aria-selected="false" aria-controls="expertise" id="tab-expertise" data-tab="expertise">Expertise</button>
+        <button role="tab" aria-selected="false" aria-controls="contact" id="tab-contact" data-tab="contact">Contact</button>
+      </nav>
+      <button class="availability" data-tab="contact"><span></span> Disponible</button>
+    </header>
+
+    <main>
+      <section class="panel active home-panel" id="accueil" role="tabpanel" aria-labelledby="tab-accueil">
+        <div class="aurora" aria-hidden="true"><i></i><b></b><em></em></div>
+        <div class="home-content">
+          <p class="kicker">PORTFOLIO — 2026</p>
+          <h1>Créer une expérience<br /><span>qui reste.</span></h1>
+          <p class="lede">Je suis <b>Korentin Gouveia</b>, conseiller clientèle. J’associe écoute, clarté et énergie pour rendre chaque rencontre mémorable.</p>
+          <div class="home-actions"><button class="primary-action" data-tab="parcours">Découvrir mon parcours <b>→</b></button><button class="round-action" data-tab="contact" aria-label="Me contacter">↗</button></div>
+        </div>
+        <div class="orbital-card" aria-label="Profil Korentin Gouveia">
+          <div class="orbital-top"><span>KG / 22</span><span>AMIENS, FR</span></div>
+          <div class="orbital-ring"><strong>RELATION<br />CLIENT</strong><i>✦</i></div>
+          <div class="orbital-bottom"><span>CONSEILLER<br />CLIENTÈLE</span><b>01</b></div>
+        </div>
+        <p class="scroll-cue">FAITES GLISSER LES ONGLETS <span>→</span></p>
+      </section>
+
+      <section class="panel journey-panel" id="parcours" role="tabpanel" aria-labelledby="tab-parcours" hidden>
+        <div class="panel-intro"><p class="kicker">MON PARCOURS</p><h2>Une trajectoire<br />orientée <span>humain.</span></h2><p>Chaque expérience a renforcé mon goût pour le conseil, la précision et la qualité de l’accueil.</p></div>
+        <div class="timeline">
+          <article class="timeline-card card-pink"><span class="year">2025—26</span><span class="index">01</span><h3>Conseiller clientèle bancaire</h3><p>SG Crédit du Nord<br />Montcornet & Vervins · Alternance</p><ul><li>Conseil & accompagnement</li><li>Solutions bancaires</li><li>Autonomie digitale</li></ul></article>
+          <article class="timeline-card card-violet"><span class="year">ÉTÉ 2026</span><span class="index">02</span><h3>Conseiller clientèle bancaire</h3><p>SG Crédit du Nord<br />Montcornet · CDD</p><ul><li>Accueil clients</li><li>Opérations courantes</li><li>Rendez-vous clientèle</li></ul></article>
+          <article class="timeline-card card-mint"><span class="year">2024—25</span><span class="index">03</span><h3>Stage banque</h3><p>SG Crédit du Nord<br />Montcornet · 12 semaines</p><ul><li>Financement & assurance</li><li>Moyens de paiement</li><li>Orientation clients</li></ul></article>
+          <article class="timeline-card card-sand"><span class="year">2022</span><span class="index">04</span><h3>Assistant administratif</h3><p>Deleage Expansion<br />Élancourt · Stage</p><ul><li>Facturation</li><li>Comptabilité</li><li>Événementiel</li></ul></article>
+        </div>
+      </section>
+
+      <section class="panel expertise-panel" id="expertise" role="tabpanel" aria-labelledby="tab-expertise" hidden>
+        <div class="panel-intro"><p class="kicker">MON EXPERTISE</p><h2>Les détails font<br /><span>la différence.</span></h2></div>
+        <div class="expertise-layout">
+          <div class="skills-stack">
+            <article><span>01</span><h3>Écouter</h3><p>Comprendre les attentes, même quand elles ne sont pas exprimées.</p></article>
+            <article><span>02</span><h3>Guider</h3><p>Rendre chaque réponse limpide, utile et personnalisée.</p></article>
+            <article><span>03</span><h3>Fidéliser</h3><p>Installer une relation de confiance qui dure au-delà d’un échange.</p></article>
+          </div>
+          <div class="capability-card"><div class="shine"></div><p>MON<br />SAVOIR-FAIRE</p><strong>Client<br /><i>first.</i></strong><div class="capsules"><span>Relation client</span><span>Conseil</span><span>Vente</span><span>Rigueur</span><span>Autonomie</span><span>Anglais B1</span></div><small>OUTILS · WORD · EXCEL · POWERPOINT · CANVA</small></div>
+        </div>
+        <div class="education-strip"><span>FORMATION</span><b>BTS Banque · École supérieure de la banque, Villeneuve-d’Ascq</b><em>2025 — 2026</em></div>
+      </section>
+
+      <section class="panel contact-panel" id="contact" role="tabpanel" aria-labelledby="tab-contact" hidden>
+        <div class="contact-glow"></div>
+        <div class="contact-content"><p class="kicker">PRENONS CONTACT</p><h2>Le prochain<br />chapitre <span>commence ici.</span></h2><a class="email-link" href="mailto:lhermittekorentin@gmail.com">lhermittekorentin@gmail.com <b>↗</b></a><div class="contact-details"><a href="tel:+33603822009">06 03 82 20 09</a><span>Amiens · Permis B · Véhicule</span><span>Recherche CDD / CDI</span></div></div>
+        <div class="contact-mark">K<span>G</span><i>✦</i></div>
+      </section>
+    </main>
+    <footer><span>© 2026 KORENTIN GOUVEIA</span><span>DESIGNED FOR WHAT’S NEXT</span></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
